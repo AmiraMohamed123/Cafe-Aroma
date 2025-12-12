@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Coffe</title>
+    <link rel="stylesheet" href="../sign-up/css/style-sign-up.css">
+    <link rel="shortcut icon" href="../images/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <form action="../login/login.html">
+        <h2>Sign Up</h2>
+        <div class="row">
+            <div>
+                <i class="fa-solid fa-user"></i>
+                <input type="text" name="Full Name" placeholder="Full Name" title="Enter Your Full Name As It Appears on Your ID" required>
+            </div>
+            <div>
+                <i class="fa-solid fa-user-circle"></i>
+                <input type="text" name="Name" placeholder="User Name" title="Plase Enter a User Name" required>
+            </div>
+            <div>
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" name="Email" placeholder="example@example.com" title="Enter a Valid Email Address (e.g.,you@example.com)" required>
+            </div>
+            <div>
+                <i class="fa-solid fa-key"></i>
+                <input type="password" placeholder="Password" name="Password" required title="Password must be at least 8 characters, include letters and numbers">
+            </div>
+            <div>
+                <i class="fa-solid fa-key"></i>
+                <input type="password" placeholder="Confirm Password" name="Confirm Password" required title="Re-enter The Same Password To Confirm">
+            </div>
+            <div>
+                <i class="fa-solid fa-phone"></i>
+                <input type="tel" name="Phone Number" placeholder="Phone Number" title="Enter Your Mobile Number Starting With Country Code If Needed" required>
+            </div>
+            <div class="select">
+                <i class="fa-solid fa-venus-mars"></i>
+                <select name="Gender" title="Select Your Gender" required>
+                    <option value="1" selected>Select Gender</option>
+                    <option value="2">Male</option>
+                    <option value="3">Female</option>
+                </select> 
+            </div>
+            <div class="date">
+                <i class="fa-solid fa-calendar"></i>
+                <input type="date" name="Date of Birth" title="Choose Your Birthdate (You Must Be Over 13)" required>
+            </div>
+        </div>
+        <div class="checkbox">
+            <input type="checkbox" name="I Agree To Terms and Conditions" id="I Agree To Terms and Conditions" placeholder="I Agree To Terms and Conditions" required>
+            <label for="I Agree To Terms and Conditions">I Agree To Terms and Conditions</label>
+        </div>
+        <div class="sign">
+            <button>Sign Up</button> 
+        </div>
+        <div class="login">
+            <p>Already Have an Account? <a href="../login/login.html">Login</a></p>
+        </div>
+    </form>
+</body>
+</html>
